@@ -1,23 +1,12 @@
-<h1 align="center">Hi 👋, I'm Laggy</h1>
-<h3 align="center">I am an Aspiring Cybersec Analyst and Game Developer</h3>
 
+# 💻 Tech Stack:
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=laggy-boy&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=laggy-boy&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=laggy-boy&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-- 🔭 I’m currently working on [Block Game](https://github.com/laggy-boy/BlockGame)
+---
+[![](https://komarev.com/ghpvc/?username=laggy-boy&icon=0&color=0)](https://visitcount.itsvg.in)
 
-- 🌱 I’m currently learning **Python Pygame and CyberSec**
-
-- ⚡ Fun fact **Nothing:)**
-
-
-
-
-<div align="center">
-
-### Languages and Tools
-  
-</div>
-
-<div align="center">
-	<code><img width="50" src="https://user-images.githubusercontent.com/25181517/183423507-c056a6f9-1ba8-4312-a350-19bcbc5a8697.png" alt="Python" title="Python"/></code>
-	<code><img width="50" src="https://github.com/marwin1991/profile-technology-icons/assets/76012086/cbaed680-d3a4-4693-9de6-23cdf5345928" alt="Pygame" title="Pygame"/></code>
-</div>
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
