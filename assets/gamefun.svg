@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">GameFun — Shadow the Cat</title>
+  <desc id="desc">An offline Android virtual pet and arcade. Explore the project and download the APK.</desc>
+  <defs><linearGradient id="bg" x2="1200" y2="210" gradientUnits="userSpaceOnUse"><stop stop-color="#141414"/><stop offset="1" stop-color="#090909"/></linearGradient></defs>
+  <rect x=".5" y=".5" width="1199" height="209" rx="16" fill="url(#bg)" stroke="#353535"/>
+  <text x="36" y="39" fill="#888888" font-family="'Courier New',monospace" font-size="11" letter-spacing="2">01 / ANDROID</text>
+  <text x="36" y="93" fill="#eeeeee" font-family="Arial,sans-serif" font-size="36" font-weight="700" letter-spacing="-1">GameFun</text>
+  <text x="36" y="127" fill="#a6a6a6" font-family="Arial,sans-serif" font-size="19">Shadow the Cat. A little companion, a pocket arcade.</text>
+  <text x="36" y="179" fill="#dddddd" font-family="'Courier New',monospace" font-size="12" letter-spacing="1">OFFLINE / MINIGAMES / MUSIC</text>
+  <path d="M985 135V87L1002 101H1030L1047 87V135Q1016 157 985 135Z" stroke="#d3d3d3" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M998 120H1004M1028 120H1034M1013 130L1016 133L1019 130" stroke="#d3d3d3" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="1016" cy="117" r="62" stroke="#333333"/>
+  <path d="M1110 105H1138M1126 93L1138 105L1126 117" stroke="#eeeeee" stroke-width="2"/>
+</svg>

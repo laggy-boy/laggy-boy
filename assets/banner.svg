@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">laggy-boy — after hours</title>
+  <desc id="desc">A monochrome eclipse, orbital lines and stars beside the laggy-boy wordmark. C++, Android, and terminal experiments.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="400" gradientUnits="userSpaceOnUse"><stop stop-color="#111111"/><stop offset="1" stop-color="#050505"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#d9d9d9" stop-opacity=".15"/><stop offset="1" stop-color="#d9d9d9" stop-opacity="0"/></radialGradient>
+    <linearGradient id="moon" x1="843" y1="104" x2="1006" y2="288" gradientUnits="userSpaceOnUse"><stop stop-color="#ffffff"/><stop offset=".48" stop-color="#bdbdbd"/><stop offset="1" stop-color="#292929"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" stroke="#ffffff" stroke-opacity=".025"/></pattern>
+    <pattern id="scan" width="4" height="5" patternUnits="userSpaceOnUse"><path d="M0 0H4" stroke="#000000" stroke-opacity=".17"/></pattern>
+    <clipPath id="clip"><rect x="1" y="1" width="1198" height="398" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="400" fill="url(#bg)"/>
+    <rect width="1200" height="400" fill="url(#grid)"/>
+    <circle cx="936" cy="196" r="250" fill="url(#halo)"/>
+    <path d="M56 52H80M56 52V76M1144 324V348H1120" stroke="#707070"/>
+    <g font-family="'Courier New',monospace" font-size="12" letter-spacing="2">
+      <text x="84" y="58" fill="#a0a0a0">PERSONAL ARCHIVE</text>
+      <text x="1143" y="58" text-anchor="end" fill="#777777">AFTER HOURS / 001</text>
+    </g>
+    <path d="M60 98H642" stroke="#303030"/>
+    <text x="56" y="215" fill="#f3f3f3" font-family="'Arial Black','Arial',sans-serif" font-size="104" font-weight="900" letter-spacing="-7">laggy-boy<tspan fill="#696969">.</tspan></text>
+    <text x="62" y="259" fill="#aaaaaa" font-family="'Courier New',monospace" font-size="18" letter-spacing=".5">small worlds. late nights.</text>
+    <g font-family="'Courier New',monospace" font-size="12" letter-spacing="1.7" fill="#d6d6d6">
+      <text x="62" y="339">C++</text><circle cx="112" cy="335" r="1.5" fill="#666666"/>
+      <text x="135" y="339">ANDROID</text><circle cx="228" cy="335" r="1.5" fill="#666666"/>
+      <text x="251" y="339">TERMINAL EXPERIMENTS</text>
+    </g>
+    <g stroke="#555555" stroke-width=".8">
+      <circle cx="932" cy="200" r="146" stroke-dasharray="2 9"/>
+      <ellipse cx="932" cy="200" rx="206" ry="57" transform="rotate(-29 932 200)"/>
+      <path d="M739 200H1125M932 7V393" stroke="#292929" stroke-dasharray="3 9"/>
+    </g>
+    <circle cx="932" cy="200" r="96" fill="url(#moon)"/>
+    <circle cx="956" cy="184" r="88" fill="#080808"/>
+    <circle cx="932" cy="200" r="96" fill="url(#scan)"/>
+    <circle cx="932" cy="200" r="97" stroke="#bcbcbc" stroke-opacity=".15"/>
+    <path d="M832 88V110M821 99H843M1084 274V288M1077 281H1091M1042 81V89M1038 85H1046" stroke="#d7d7d7"/>
+    <circle cx="786" cy="281" r="3" fill="#e8e8e8"/>
+    <circle cx="1101" cy="105" r="1.5" fill="#9c9c9c"/>
+    <circle cx="1001" cy="341" r="1.5" fill="#9c9c9c"/>
+    <path d="M771 320H808L830 298" stroke="#666666"/>
+    <text x="738" y="340" fill="#777777" font-family="'Courier New',monospace" font-size="10" letter-spacing="2">STILL BUILDING</text>
+    <path d="M1143 104V278" stroke="#343434"/>
+    <path d="M1139 120H1147M1139 160H1147M1139 200H1147M1139 240H1147" stroke="#666666"/>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="399" rx="20" stroke="#363636"/>
+</svg>
